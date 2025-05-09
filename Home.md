@@ -1,4 +1,4 @@
-# Ros2_for_montering
+# ROS2_for_montering
 
 ## Project Overview
 Welcome to the GitHub repository for our Bachelor project, ROS2_for_montering, developed in collaboration with Goodtech. This project was undertaken by students from the Western Norway University of Applied Sciences (Høgskulen på Vestlandet), Martin Repvik Olsbø and Fredrik Maudal Falk.
