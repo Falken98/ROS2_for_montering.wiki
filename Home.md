@@ -14,8 +14,8 @@ This repository contains all the files and structures related to our Bachelor pr
 ## Project Description
 Ros2_for_montering is focused on the use of ROS2 in robot assembly lines containing multiple robots for collaboration. This project aims to be a first attempt, (we do not claim to be first), on making use of ROS2 in robot collaboration setups, and to make a review on the topic. The repository showcases our efforts in utilizing ROS2 for efficient and effective assembly processes.
 
-## demonstaration
-insert here
+## Demonstaration
+[![Watch the video](https://img.youtube.com/vi/twDHCXZo6cU/maxresdefault.jpg)](https://youtu.be/twDHCXZo6cU)
 
 ## Acnowledgements
 We would like to extend our gratitude to Goodtech for their support and guidance throughout this project. Additionally, we thank the faculty and staff at the Western Norway University of Applied Sciences for their invaluable assistance.
